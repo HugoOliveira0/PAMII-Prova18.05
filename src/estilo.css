@@ -1,0 +1,59 @@
+.mini-painel {
+	min-height: 100vh;
+	padding: 32px 20px 48px;
+	background:
+		radial-gradient(circle at top, rgba(59, 119, 197, 0.16), transparent 35%),
+		linear-gradient(180deg, #f5f7ff 0%, #eef2f9 100%);
+}
+
+.mini-painel__header {
+	max-width: 980px;
+	margin: 0 auto 28px;
+	text-align: center;
+}
+
+.mini-painel__subtitle {
+	margin: 0 0 8px;
+	font-size: 0.9rem;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: #4b5bdc;
+	font-weight: 700;
+}
+
+.mini-painel__header h1 {
+	margin: 0;
+	font-size: clamp(2rem, 4vw, 3.2rem);
+	color: #172033;
+}
+
+.mini-painel__text {
+	max-width: 700px;
+	margin: 12px auto 0;
+	color: #53607a;
+	font-size: 1.05rem;
+	line-height: 1.6;
+}
+
+.mini-painel__grid {
+	max-width: 1280px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 20px;
+	align-items: stretch;
+}
+
+.mini-painel__grid > * {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	padding: 14px;
+}
+
+.mini-painel .container {
+	margin: 0;
+}
+
